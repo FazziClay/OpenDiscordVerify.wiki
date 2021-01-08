@@ -1,1 +1,1 @@
-d
+[config.yml documentation](https://f.ru/)
